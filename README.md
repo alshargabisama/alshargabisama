@@ -6,6 +6,9 @@
 </a>
 
 <p>
+  <a href="https://www.linkedin.com/in/samaa-galal-alshargabi-66587028a">
+    <img src="https://img.shields.io/badge/LinkedIn-Samaa_Al--Shargabi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:alshargabisama@gmail.com">
     <img src="https://img.shields.io/badge/Email-alshargabisama%40gmail.com-7AA2F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -74,16 +77,4 @@ Collaborative team project hosted in private repositories:
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alshargabisama&show_icons=true&theme=tokyonight&hide_border=true" alt="Samaa's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alshargabisama&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=alshargabisama&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alshargabisama&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-</div>
+  <img height="165" src="
