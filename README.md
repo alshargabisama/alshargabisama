@@ -77,4 +77,10 @@ Collaborative team project hosted in private repositories:
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alshargabisama&show_icons=true&theme=tokyonight&hide_border=true" alt="Samaa's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alshargabisama&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=alshargabisama&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
